@@ -49,7 +49,7 @@ The mark has one colour. The N and the bar are holes: do not fill them with anot
 ## Do not
 
 - Do not round the corners of the mark. Sharp corners are part of the shape.
-- Do not move the bar. It stays under the N, with a gap equal to its own thickness (16 units on a 200 grid, the lines are 28).
+- Do not move the bar. It stays under the N, with the gap of 16 units on a 200 grid (the lines are 22).
 - Do not turn or mirror the N.
 - Do not add a gradient, a shadow or an outline.
 - Do not use a mark colour that is not in the table above.

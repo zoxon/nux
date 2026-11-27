@@ -4,7 +4,7 @@
 Edit the PALETTE block to change a colour, then run: python3 build_kit.py   (writes ../svg).
 
 The mark is a solid square with an N and a bar under it cut out. The bar is the bar of the old Nux logo (it stood under the U).
-The N and the bar are drawn from straight lines of equal weight (28 units on a 200 grid). Their block stands in the middle of the square:
+The N and the bar are drawn from straight lines of equal weight (22 units on a 200 grid). Their block stands in the middle of the square:
 the N is turned-symmetric, and the bar balances the weight, so the centre of mass is within 0.5 unit of the centre of the block.
 """
 from pathlib import Path
@@ -38,8 +38,9 @@ def rect(x, y, w, h):
   return poly([(x, y), (x + w, y), (x + w, y + h), (x, y + h)])
 
 
-# Main cut on a 200 grid, from 40 px up. N 108 x 90, lines 28, gap 16, bar 108 x 28.
-LETTER = n_outline(46, 33, 108, 90, 28) + rect(46, 139, 108, 28)
+# Main cut on a 200 grid, from 40 px up. N 108 x 88, lines 22, gap 16, bar 108 x 22. (The lines were 28 until 2026-11-27: the weight check
+# against the other zoxon logos showed that the N was the heaviest letter.)
+LETTER = n_outline(46, 37, 108, 88, 22) + rect(46, 141, 108, 22)
 MAIN = rect(0, 0, 200, 200) + LETTER
 
 

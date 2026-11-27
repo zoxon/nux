@@ -51,7 +51,7 @@ This is a redesign. The old logo was the word NUX in purple (`#8938EC`) with a s
 
 - There is a symbol now: a square that works at 16 px and as an avatar.
 - The letter is an N, the first letter of the name, cut out of the square. The old U stood alone in the word.
-- The bar is as thick as the strokes of the N (28 units), and the gap is 16 units.
+- The bar is as thick as the strokes of the N (22 units), and the gap is 16 units. The lines were 28 until 2026-11-27. A check of the line weight against the other zoxon logos showed that the N was the heaviest letter, so the lines were thinned to match the family (about 19 percent of the mark box).
 - The N and the bar stand in the middle of the square. The N is symmetric, and the bar balances its weight, so no optical shift was needed.
 - A pixel cut of the N for 16, 32 and 48 px: the diagonal steps one pixel a row.
 
