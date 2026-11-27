@@ -68,15 +68,15 @@ This is a redesign. The old logo was the word NUX in purple (`#8938EC`) with a s
 | The U and the bar in a square | The U is the closest to the old logo, but the N is the first letter of the name. |
 | Two-colour versions (purple and slate, purple and white or black) | The purple tile with the letter as a hole is simpler, and one colour works on every ground. |
 
-## Move the project to the new mark
+## Move to the new mark (done)
 
-The project files that use the old mark are not changed yet. The old logo is kept in `previous/logo.svg`.
+The project uses the new mark. The old logo is kept in `previous/logo.svg`.
 
-| File | Now | After the move |
-|---|---|---|
-| `logo.svg` (project root) | The word NUX, 74 x 35. | The new square (`brand/svg/symbol-ink.svg`), same path. |
-| `Readme.md` | `# ![Nux Logo](./logo.svg)`, a heading with the old word. | The picture header (see Quick use), aligned left. |
-| `favicon.ico` | Does not exist. | `brand/favicon.ico` and `brand/svg/favicon.svg`, if the project has a page. |
+| File | Change |
+|---|---|
+| `logo.svg` (project root) | Replaced by the new square (`brand/svg/symbol-ink.svg`), same path. |
+| `Readme.md` | The picture header of `brand/` replaces the heading with the old word. It is aligned left. |
+| `favicon.ico` | The project has no page, so none is needed. Use `brand/favicon.ico` and `brand/svg/favicon.svg` when a page appears. |
 
 ## Open checks
 
