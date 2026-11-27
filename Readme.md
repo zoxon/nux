@@ -1,4 +1,7 @@
-# ![Nux Logo](./logo.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/readme-header-dark.svg">
+  <img src="brand/readme-header-light.svg" width="520" alt="Nux: nano framework for UI components in TypeScript">
+</picture>
 
 Nux — tiny core. total control.
 
